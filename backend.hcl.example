@@ -1,0 +1,11 @@
+# Example backend configuration for S3 backend
+# Copy to backend.hcl and customize values, then run:
+#   terraform init -backend-config=backend.hcl
+
+bucket         = "my-company-terraform-state-bucket"
+key            = "terraform/state/terraform.tfstate"
+region         = "us-west-2"
+encrypt        = true
+# Optional: use the DynamoDB table for state locking
+# Ensure this table exists (created by backend-resources.tf)
+dynamodb_table = "my-company-terraform-state-lock"
