@@ -21,13 +21,13 @@ variable "project_name" {
 variable "state_bucket_name" {
   description = "Name of the S3 bucket for Terraform state"
   type        = string
-  default     = "your-terraform-state-bucket"
+  default     = "robterraformstate"
 }
 
 variable "dynamodb_table_name" {
   description = "Name of the DynamoDB table for state locking"
   type        = string
-  default     = "terraform-state-lock"
+  default     = "robterraform-state-lock"
 }
 
 # AWS CLI profile name to use for authentication with the AWS provider.
@@ -35,5 +35,5 @@ variable "dynamodb_table_name" {
 variable "aws_profile" {
   description = "AWS CLI profile name"
   type        = string
-  default     = "default"
+  default     = "512752756525_AdministratorAccess"
 }
